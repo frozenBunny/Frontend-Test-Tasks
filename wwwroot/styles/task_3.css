@@ -1,0 +1,143 @@
+:root {
+    /* Базовый серый */
+    --color-default-light: #f0f0f0;
+    --color-default-base: #e0e0e0;
+    --color-default-dark: #b5b5b5;
+    
+    /* Красный (Danger) */
+    --color-danger-light: #f6a7a7;
+    --color-danger-base: #da2929;
+    --color-danger-dark: #a91f1f;
+
+    /* Зеленый (Success) */
+    --color-success-light: #a9c67e;
+    --color-success-base: #7eac48;
+    --color-success-dark: #5c8332;
+    
+    --color-text: #333;
+    --color-text-light: white;
+    --btn-radius: 4px;
+    --btn-padding: 8px 15px;
+}
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: var(--btn-padding);
+    border: 1px solid transparent;
+    border-radius: var(--btn-radius);
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 500;
+    text-align: center;
+    transition: all 0.2s ease;
+    white-space: nowrap;
+    user-select: none;
+    line-height: 1.2;
+    box-shadow: 0 1px 1px rgba(0, 0, 0, 0.1);
+}
+
+
+/* 1. Default (Серый) */
+.btn--default {
+    background-color: var(--color-default-base);
+    color: var(--color-text);
+    border-color: #ccc;
+    background: linear-gradient(to top, #e0e0e0, #f8f8f8);
+}
+
+/* 2. Danger (Красный) */
+.btn--danger {
+    background-color: var(--color-danger-base);
+    color: var(--color-text-light);
+    border-color: var(--color-danger-dark);
+    background: linear-gradient(to top, #c41e1e, #ff4c4c);
+}
+
+/* 3. Success (Зеленый) */
+.btn--success {
+    background-color: var(--color-success-base);
+    color: var(--color-text-light);
+    border-color: var(--color-success-dark);
+    background: linear-gradient(to top, #7eac48, #94c460);
+}
+
+
+
+/* :hover */
+.btn--hover, 
+.btn:hover {
+    filter: brightness(1.1);
+    transform: translateY(-1px);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.15);
+}
+
+/* :active */
+.btn--active,
+.btn:active {
+    filter: brightness(0.9);
+    transform: translateY(1px);
+    box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.2);
+}
+
+/* :disabled */
+.btn--ghost,
+.btn:disabled {
+    background-color: var(--color-default-light);
+    border-color: #e0e0e0;
+    color: #999;
+    box-shadow: none;
+    background: var(--color-default-light);
+    
+    &.btn--danger {
+        background-color: #f7d6d6;
+        color: #b04040;
+    }
+    &.btn--success {
+        background-color: #d8e6c5;
+        color: #7d965d;
+    }
+}
+
+
+
+.btn--outline {
+    background: white;
+    color: var(--color-text);
+}
+.btn--danger.btn--outline {
+    border-color: var(--color-danger-base);
+    color: var(--color-danger-base);
+}
+.btn--success.btn--outline {
+    border-color: var(--color-success-base);
+    color: var(--color-success-base);
+}
+
+/* Красная рамка при hover/active */
+.btn--danger.btn--outline.btn--hover,
+.btn--danger.btn--outline.btn--active,
+.btn--danger.btn--outline:hover,
+.btn--danger.btn--outline:active {
+    background-color: var(--color-default-light);
+}
+
+/* Кнопка со стрелкой */
+.btn--arrow .arrow {
+    margin-left: 5px;
+    font-size: 0.8em;
+}
+
+
+/* --- Нижний ряд --- */
+
+.btn--icon {
+    background: linear-gradient(to top, var(--color-default-base), var(--color-default-light));
+    border-color: #ccc;
+}
+
+.btn--icon .fas {
+    margin-right: 8px;
+    font-size: 16px;
+}

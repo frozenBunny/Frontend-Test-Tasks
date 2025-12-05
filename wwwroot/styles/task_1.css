@@ -1,0 +1,105 @@
+:root {
+    --color-gold: #c0a062;
+    --color-paper: #fdfaf2;
+    --color-paper-light: #e8e2d5;
+    --color-text: #3d3d3d;
+    --color-text-dark: #1a1a1a;
+    --color-text-muted: #555;
+    --color-divider: #ddd;
+    --color-quote-bg: rgba(0, 0, 0, 0.03);
+}
+
+html {
+    scrollbar-color: var(--color-gold) var(--color-paper-light);
+}
+
+::-webkit-scrollbar-track {
+    background: var(--color-paper-light);
+}
+
+::-webkit-scrollbar-thumb {
+    background-color: var(--color-gold);
+}
+
+body {
+    margin: 0;
+    padding: 60px 20px;
+    background: var(--color-paper);
+    font-family: 'Lora', serif;
+    font-size: 18px;
+    line-height: 1.8;
+    color: var(--color-text);
+}
+
+.koan-container {
+    max-width: 720px;
+    margin: 0 auto;
+}
+
+.main-title,
+.chapter-title {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    text-align: center;
+    color: var(--color-text-dark);
+}
+
+.main-title {
+    font-size: 42px;
+    margin: 0 0 60px;
+    letter-spacing: 1px;
+}
+
+.chapter-title {
+    font-size: 28px;
+    margin: 60px 0 20px;
+}
+
+.sub-title {
+    font-family: 'Lora', serif;
+    font-style: italic;
+    font-weight: 700;
+    font-size: 20px;
+    text-align: center;
+    margin: 0 0 30px;
+    color: var(--color-text-muted);
+}
+
+p {
+    margin: 0 0 1.5em;
+}
+
+i {
+    color: var(--color-text-dark);
+}
+
+hr {
+    border: none;
+    border-top: 1px solid var(--color-divider);
+    margin: 60px 0;
+}
+
+/* Цитаты */
+blockquote {
+    margin: 2em 0;
+    padding: 1.5em 2em;
+    background-color: var(--color-quote-bg);
+    border-left: 4px solid var(--color-gold);
+    font-style: italic;
+    font-size: 1.1em;
+    line-height: 1.6;
+    text-align: center;
+    color: var(--color-text-dark);
+}
+
+.final-koan {
+    font-family: 'Montserrat', sans-serif;
+    font-style: normal;
+    font-weight: 700;
+    font-size: 22px;
+    border-left: none;
+    border-top: 2px solid var(--color-gold);
+    background-color: transparent;
+    padding-top: 1.5em;
+    margin-top: 2.5em;
+}

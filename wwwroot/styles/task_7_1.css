@@ -1,0 +1,52 @@
+.retro-page {
+    margin: auto;
+    height: 100vh;
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    background-color: #436da0;
+    font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto,
+        "Helvetica Neue", Arial, sans-serif;
+}
+
+.retro-btn {
+    width: 102px;
+    height: 33px;
+
+    border-radius: 17px;
+
+    border: 0.5px solid rgb(31, 63, 102);
+
+    background: linear-gradient(to bottom, #4e81b8 0%, #375e87 100%);
+    box-shadow:
+        0 1px 1px rgba(255, 255, 255, 0.35) inset,
+        0 1px 2px rgba(0, 0, 0, 0.5);
+    line-height: 33px;
+    text-align: center;
+
+    color: #ececec;
+    font-size: 14px;
+    font-weight: 600;
+    text-shadow: 0 -0.5px 0 rgba(0, 0, 0, 0.5);
+
+    cursor: pointer;
+
+    transition:
+        background 0.18s ease-out,
+        box-shadow 0.18s ease-out,
+        transform 0.08s ease-out,
+        opacity 0.18s ease-out;
+}
+
+.retro-btn:hover:not(:disabled) {
+    color: #ffffff;
+    background: linear-gradient(to bottom, #6da0cf 0%, #4b79aa 100%);
+}
+
+.retro-btn:active:not(:disabled) {
+    color: #ececec;
+    background: #406694;
+    box-shadow: 
+        0 2px 4px rgba(0, 0, 0, 0.5) inset,
+        0 1px 1px  rgba(255, 255, 255, 0.288);
+}

@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8" />
+    <title>Заполните поля</title>
+    <link rel="stylesheet" href="../styles/task_2.css" />
+</head>
+<body class="page">
+<main class="page__main">
+    <section class="form-section">
+        <header class="form-section__header">
+            <h1 class="form-section__title">Заполните поля</h1>
+            <a href="#" class="form-section__link">ну пожалуйста</a>
+        </header>
+
+        <form class="form" action="#" method="post">
+            <div class="form__block form__block--primary">
+                <h2 class="form__block-title">Основное</h2>
+
+                <div class="form__row">
+                    <label class="form__label" for="name">Имя</label>
+                    <input
+                        class="form__input"
+                        type="text"
+                        id="name"
+                        name="name"
+                        placeholder="по паспорту"
+                        required
+                    />
+                </div>
+
+                <div class="form__row">
+                    <label class="form__label" for="mood-color">
+                        Цвет вашего настроения
+                    </label>
+                    <input
+                        class="form__input form__input--color"
+                        type="color"
+                        id="mood-color"
+                        name="moodColor"
+                        value="#0000ff"
+                    />
+                </div>
+            </div>
+
+            <div class="form__block form__block--secondary">
+                <h2 class="form__block-title">Дополнительное</h2>
+
+                <div class="form__row">
+                    <label class="form__label" for="comment">Комментарий</label>
+                    <textarea
+                        class="form__textarea"
+                        id="comment"
+                        name="comment"
+                        rows="3"
+                        placeholder="Напишите хоть что-нибудь.
+Если хотите, конечно."
+                    ></textarea>
+                </div>
+            </div>
+
+            <div class="form__block--footer">
+                <div class="form__row form__row--single">
+                    <label class="form__radio">
+                        <input type="radio" name="choice" value="just-radio" />
+                        <span class="form__radio-label">
+                            Ну а тут просто полежит радиобатон
+                        </span>
+                    </label>
+                </div>
+
+                <div class="form__row form__row--single">
+                    <label class="form__checkbox">
+                        <input type="checkbox" name="agree" checked />
+                        <span class="form__checkbox-label">
+                            Соглашаюсь на всё, что бы вы не придумали и осознанно,
+                            что это может означать <a href="#">что угодно</a>
+                        </span>
+                    </label>
+                </div>
+
+                <div class="form__actions">
+                    <button class="button button--primary" type="submit">
+                        Отправить все мои данные
+                    </button>
+                </div>
+            </div>
+        </form>
+    </section>
+</main>
+</body>
+</html>

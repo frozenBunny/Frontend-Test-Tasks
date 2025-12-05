@@ -1,0 +1,87 @@
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    margin: 0;
+    padding: 0;
+}
+
+body.page {
+    font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto,
+        "Helvetica Neue", Arial, sans-serif;
+    background: #f3f3f3;
+    color: #333;
+}
+
+.page__main {
+    padding: 40px 0;
+}
+
+/* Блок с витриной */
+
+.vitrine {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 24px 32px 32px;
+    background: #ffffff;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.12);
+}
+
+.vitrine__title {
+    margin: 0 0 16px;
+    font-size: 22px;
+    font-weight: 500;
+}
+
+/* Область прокрутки */
+
+.vitrine__viewport {
+    display: flex;
+    gap: 32px;
+    padding: 16px 0 24px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scroll-behavior: smooth;
+}
+
+.vitrine__viewport::-webkit-scrollbar {
+    height: 8px;
+}
+
+.vitrine__viewport::-webkit-scrollbar-track {
+    background: #d8d8d8;
+    border-radius: 4px;
+}
+
+.vitrine__viewport::-webkit-scrollbar-thumb {
+    background-color: #8b1d25;
+    border-radius: 4px;
+}
+
+/* Карточка товара */
+
+.card {
+    flex: 0 0 260px;
+    border-right: 1px solid #eeeeee;
+    padding-right: 24px;
+}
+
+.card__image {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin-bottom: 12px;
+    object-fit: contain;
+}
+
+.card__title {
+    margin: 0;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 1.5;
+    color: #444;
+}
